@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "failIfUnavailable": true,
+  "allowUnsandboxedCommands": false,
+  "autoAllowBashIfSandboxed": false,
+  "network": {
+    "strictAllowlist": true,
+    "allowedDomains": []
+  },
+  "filesystem": {
+    "denyWrite": []
+  }
+}

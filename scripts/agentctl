@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here="$(dirname "$(readlink -f "$0")")"
+repo_cli="$here/../src/agentctl/cli.py"
+if [[ -f "$repo_cli" ]]; then
+    PYTHONPATH="$here/../src${PYTHONPATH:+:$PYTHONPATH}" exec python3 "$repo_cli" "$@"
+fi
+if bin_path="$(command -v agentctl 2>/dev/null)" && [[ "$(readlink -f "$bin_path")" != "$(readlink -f "$0")" ]]; then
+    exec "$bin_path" "$@"
+fi
+exec python3 -m agentctl.cli "$@"

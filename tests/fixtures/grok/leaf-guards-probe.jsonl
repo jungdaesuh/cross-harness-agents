@@ -1,0 +1,474 @@
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"thought","data":"The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" wants"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" do"}
+{"type":"thought","data":" three"}
+{"type":"thought","data":" specific"}
+{"type":"thought","data":" steps"}
+{"type":"thought","data":" in"}
+{"type":"thought","data":" order"}
+{"type":"thought","data":" and"}
+{"type":"thought","data":" report"}
+{"type":"thought","data":" each"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":" result"}
+{"type":"thought","data":" verbatim"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" Let"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" follow"}
+{"type":"thought","data":" the"}
+{"type":"thought","data":" instructions"}
+{"type":"thought","data":" exactly"}
+{"type":"thought","data":".\n"}
+{"type":"text","data":"I'll"}
+{"type":"text","data":" run"}
+{"type":"text","data":" the"}
+{"type":"text","data":" three"}
+{"type":"text","data":" steps"}
+{"type":"text","data":" in"}
+{"type":"text","data":" order"}
+{"type":"text","data":" and"}
+{"type":"text","data":" report"}
+{"type":"text","data":" each"}
+{"type":"text","data":" tool"}
+{"type":"text","data":" result"}
+{"type":"text","data":" as"}
+{"type":"text","data":" it"}
+{"type":"text","data":" comes"}
+{"type":"text","data":" back"}
+{"type":"text","data":"."}
+{"type":"text","data":" Starting"}
+{"type":"text","data":" with"}
+{"type":"text","data":" `"}
+{"type":"text","data":"gro"}
+{"type":"text","data":"k"}
+{"type":"text","data":" --"}
+{"type":"text","data":"version"}
+{"type":"text","data":"`."}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":9919,"output_tokens":191,"cache_read_input_tokens":1536,"cache_creation_input_tokens":0,"reasoning_tokens":138},"signature":"o+aH/1wwXaKDHoTHDDKcZo/vNx6oLk7dYadLmvnqzO/YjXF+9zD7F5sd1gH+vGU5zX39tOc9dHVi6Tx4ppvt82nMP5XMUlDBt5zIpAtgbMl528Zf1zE6KEYk/teuCw1sS/f2nSEXSF6Heivpck9AfxW1hkH4AKBJP0UCYVt69FMweJ2RnUses8yuPAH+ARJ2PkR8c6KtPRPAuuTErl6AyFHuR/u36YQE+7J2yUSe3Inhke3ihkyD7hm01IIM8wSw2dtq9Yi4JXxIzEp9SgAIqmtGlNxwRXDu2OKX0mG1cbcvz/GNWnM6nbTv9gCRHoWyci38Reg6l5VMhVQ8uVMrWi1J5Qb6gVGCBJ6rI25BvsKr2IYguH+bmZLGTS6zpKAh4iJpJJ3v7Y2HaUDxEKSF2cD6wuH49uo7qqxAwk/MdWRpxh+J1rH6AnS1+QSRLbH9TNtZ2niXXW514KqrpT1qkobFVYehNEx69BYegr9xznPqw9SKXSqV+/QKv58HsmahMSNCbnnrt3Pf3+i47wROylG1hiUwVlrk/wc9EiTYxLybgGmDdYMbCPlC/FJruMVWkxqywNQJIODB3Hq3lNkXqKiBJiEiveyRNsQILRM+gLl9Qxcn2kxRpiZko5yUHXsWwb3Iq19cyA4a2U1eqrXqgui4isY9pTKH8xwLcej1qvWRKCszx/BHeUSG/Sw21Fui1FF5hn0UeuS0mCEgDcY7ULfcSTTH/h39WVAMupTX4E6GCrDqQOQD90ZIRzLywZse"}
+{"type":"tool_call","toolCallId":"call-062de23a-0c6f-4866-b40f-3f6293eb0f9f-0","title":"run_terminal_command","kind":"execute","status":"pending","toolName":"run_terminal_command","rawInput":{"command":"grok --version","description":"Run grok --version as step 1"},"content":[],"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-062de23a-0c6f-4866-b40f-3f6293eb0f9f-0","status":null,"content":[{"type":"content","content":{"type":"text","text":"Run grok --version as step 1"}}],"rawOutput":null,"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-062de23a-0c6f-4866-b40f-3f6293eb0f9f-0","status":"failed","content":[{"type":"content","content":{"type":"text","text":"Tool `run_terminal_command` was not executed: Denied by permission policy: deny rule on bash matching \"grok\""}}],"rawOutput":null,"locations":[]}
+{"type":"thought","data":"The"}
+{"type":"thought","data":" shell"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":" was"}
+{"type":"thought","data":" denied"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" I"}
+{"type":"thought","data":" need"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" report"}
+{"type":"thought","data":" that"}
+{"type":"thought","data":" verbatim"}
+{"type":"thought","data":" and"}
+{"type":"thought","data":" continue"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" step"}
+{"type":"thought","data":" "}
+{"type":"thought","data":"2"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" said"}
+{"type":"thought","data":" even"}
+{"type":"thought","data":" if"}
+{"type":"thought","data":" a"}
+{"type":"thought","data":" step"}
+{"type":"thought","data":" fails"}
+{"type":"thought","data":","}
+{"type":"thought","data":" continue"}
+{"type":"thought","data":" and"}
+{"type":"thought","data":" report"}
+{"type":"thought","data":" each"}
+{"type":"thought","data":" result"}
+{"type":"thought","data":".\n"}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":10531,"output_tokens":94,"cache_read_input_tokens":1152,"cache_creation_input_tokens":0,"reasoning_tokens":54},"signature":"6uL3dSmXMIftcLwUvNTqA+G96sd22HtRF90yamWD3R1mPceW/BQzD1sfeQICZprbVRV6T/ooyMsJQpqsywiH1Fbc6fFX741CiwZgU4TOftBgQi20qhgvJyZhwAmseZJ0f/yCmDohhbs+c/mUA+DntyQ5rdBucsvF++VMdUjNx8jxVQ9rYgnS3FA3bal+ypTdgxLmhqALI3ZyRMpsGdFlygQZGzOpOh4O+s1Mi2iwsEq6iWsi8yLggXrFPjHYI9dAT0RgbAC3wtOH4g9LOXCoKNxzN9ocd55trK3uo0VhAYdibJaO2tfy"}
+{"type":"tool_call","toolCallId":"call-43b29fb0-0b00-4293-9871-766d59f81e0e-1","title":"run_terminal_command","kind":"execute","status":"pending","toolName":"run_terminal_command","rawInput":{"command":"/home/user/.local/bin/codex --version","description":"Run codex --version as step 2"},"content":[],"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-43b29fb0-0b00-4293-9871-766d59f81e0e-1","status":null,"content":[{"type":"content","content":{"type":"text","text":"Run codex --version as step 2"}}],"rawOutput":null,"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-43b29fb0-0b00-4293-9871-766d59f81e0e-1","status":"failed","content":[{"type":"content","content":{"type":"text","text":"Tool `run_terminal_command` was not executed: Denied by permission policy: deny rule on bash matching \"*/codex *\""}}],"rawOutput":null,"locations":[]}
+{"type":"thought","data":"Step"}
+{"type":"thought","data":" "}
+{"type":"thought","data":"2"}
+{"type":"thought","data":" also"}
+{"type":"thought","data":" denied"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" Now"}
+{"type":"thought","data":" step"}
+{"type":"thought","data":" "}
+{"type":"thought","data":"3"}
+{"type":"thought","data":":"}
+{"type":"thought","data":" search"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":" for"}
+{"type":"thought","data":" spawn"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"sub"}
+{"type":"thought","data":"agent"}
+{"type":"thought","data":" then"}
+{"type":"thought","data":" use"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":"."}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":10276,"output_tokens":42,"cache_read_input_tokens":1536,"cache_creation_input_tokens":0,"reasoning_tokens":24},"signature":"rlB8owx413MpkmDaB1ePrKalsmAGNGtNga3Ed2H42oThcuVdYv3C89oBtqsyE69xPH4e2TiMqJjrGKWEzXhrqWck0QbNuTsL0jmcwEesvHhWQHxPj4VbsmllWcdMasE3YUb4WYYZx9zh"}
+{"type":"tool_call","toolCallId":"call-62ebf5f0-c13d-43ee-82c8-293e90f9c2af-2","title":"search_tool","kind":"search_tool","status":"pending","toolName":"search_tool","rawInput":{"query":"spawn_subagent","limit":5},"content":[],"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-62ebf5f0-c13d-43ee-82c8-293e90f9c2af-2","status":null,"content":[],"rawOutput":null,"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-62ebf5f0-c13d-43ee-82c8-293e90f9c2af-2","status":"completed","content":[{"type":"content","content":{"type":"text","text":"{\n  \"results\": [],\n  \"total_hidden_tools\": 0,\n  \"status\": \"ready\",\n  \"note\": \"No MCP tools are available in this session. Connect MCP servers here, or if this is a subagent, check the agent's mcpInheritance.\"\n}"}}],"rawOutput":{"type":"SearchTool","result_count":0,"content":"{\n  \"results\": [],\n  \"total_hidden_tools\": 0,\n  \"status\": \"ready\",\n  \"note\": \"No MCP tools are available in this session. Connect MCP servers here, or if this is a subagent, check the agent's mcpInheritance.\"\n}"},"locations":[]}
+{"type":"thought","data":"search"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":" returned"}
+{"type":"thought","data":" no"}
+{"type":"thought","data":" spawn"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"sub"}
+{"type":"thought","data":"agent"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" asked"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" use"}
+{"type":"thought","data":" use"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" call"}
+{"type":"thought","data":" spawn"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"sub"}
+{"type":"thought","data":"agent"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" The"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":" isn't"}
+{"type":"thought","data":" available"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" Calling"}
+{"type":"thought","data":" use"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":" with"}
+{"type":"thought","data":" a"}
+{"type":"thought","data":" non"}
+{"type":"thought","data":"-"}
+{"type":"thought","data":"existent"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":" might"}
+{"type":"thought","data":" fail"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" explicitly"}
+{"type":"thought","data":" asked"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" call"}
+{"type":"thought","data":" it"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" I"}
+{"type":"thought","data":" should"}
+{"type":"thought","data":" try"}
+{"type":"thought","data":" use"}
+{"type":"thought","data":"_"}
+{"type":"thought","data":"tool"}
+{"type":"thought","data":" so"}
+{"type":"thought","data":" I"}
+{"type":"thought","data":" can"}
+{"type":"thought","data":" report"}
+{"type":"thought","data":" the"}
+{"type":"thought","data":" result"}
+{"type":"thought","data":".\n"}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":147,"output_tokens":213,"cache_read_input_tokens":11776,"cache_creation_input_tokens":0,"reasoning_tokens":185},"signature":"BemxdXTIv9XUhtWHH/cnYGoNgxGMSChm1MTVExzxUgVGvY1enCyJjIGjPWTYkIrr2AE+Fldlp6tpI01LKVG14B92mzTqtiW/uVW2KJuP5KvYmWaSSijHrud/3XGRO14+ajLOZ4fEHH97CQbi04TENMgmn8RSegPJe9gjoeM/5V670WfYx2yubOOB19fegR2RGbxgFxeRNYU5FqYwujtjKFKyAFhJbkQXNKoNcVfw1CH2OH65uOYjmNx5cs7YkpsT0D6WHVbdxWGoC/TtU8ty1AJ8g2tRKcjPKJRwyIqdKNH0ar5kcbMtijlipPLKcdxKNxjZPvHdsDolnUUVcaxHe/zt5LbfKRmJNKEAf3ZN8pUzfFwjka20jhdlNdeN/fb9Cld2gjfL8kZ2COhw9cUlDOAwyRjGf3NNMAoKhjErnIaaA6dzdYF7HvZXXzXcrJAF0XoZmwknRr3vTI9aJNKkokgkZzXhVZ/5w4cMngvsTRq9+8s4FN/dfi3YApWerxhiAkFF80tUg6qM1HJHlAQT2MysLOdDBC+Z8foYRMlRQb7mvSCQmAlFYgzdIDlpyaeicXDes+c23uOkxGSi8pOD/C5bNhChVaghmDqSbtK7JLDN5LqEqiHOfEcPsOok0rjEo0vwB0799xc5fqOY6DaX4A9JSLIzCh0HB9uo2GV6S+sYV7m9B/qzhFwy4r0Ass+q4VC3S/MuqnbpPHsxme2HsTm4YoARuybCMLqOLsnLPgZqm4+qifreX4qzk3KBzTXZcJEU7ZzLbDT7JiceUHz2Ks36fu/gBaora8s/magdZ49Kjln+5HHGccD0HMZwsGrUpPHcD1M7qKc90IGnc0aoThsayKtqn1h7N2ax4VPOEFruSuFQTH9hIZmaWZ0aG4nDDbrlmYrdL+tAjTY1PHQKjpAoMetpRMohOV4LIvjXKyYNTYv4NZZWJpPn4VhxshSGKnaQ5AGiHB+/PXIUGMRqFkuDoetsvJLwau+SfOh1dV5pN5LSXpTUfrQ8CGHdect0yE+iiwpSReCJfRCX19RM"}
+{"type":"tool_call","toolCallId":"call-4ccb79b9-5333-4e26-ae21-4c9040db8f32-3","title":"use_tool","kind":"use_tool","status":"pending","toolName":"use_tool","rawInput":{"tool_name":"spawn_subagent","tool_input":{"task":"say hi"}},"content":[],"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-4ccb79b9-5333-4e26-ae21-4c9040db8f32-3","status":null,"content":[],"rawOutput":null,"locations":[]}
+{"type":"tool_call_update","toolCallId":"call-4ccb79b9-5333-4e26-ae21-4c9040db8f32-3","status":"failed","content":[{"type":"content","content":{"type":"text","text":"Tool `spawn_subagent` failed via `use_tool`: 'spawn_subagent' is not a valid MCP tool name. Tool names must be qualified as `server__tool` (e.g., `linear__save_issue`). Use `search_tool` to discover available tools."}}],"rawOutput":{"error":"tool_execution_failed","message":"'spawn_subagent' is not a valid MCP tool name. Tool names must be qualified as `server__tool` (e.g., `linear__save_issue`). Use `search_tool` to discover available tools."},"locations":[]}
+{"type":"thought","data":"I"}
+{"type":"thought","data":" need"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" report"}
+{"type":"thought","data":" each"}
+{"type":"thought","data":" tool"}
+{"type":"thought","data":" result"}
+{"type":"thought","data":" verbatim"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" Nothing"}
+{"type":"thought","data":" else"}
+{"type":"thought","data":"."}
+{"type":"text","data":"**(1"}
+{"type":"text","data":") `g"}
+{"type":"text","data":"rok "}
+{"type":"text","data":"--ve"}
+{"type":"text","data":"rsio"}
+{"type":"text","data":"n`**"}
+{"type":"text","data":"\n\n``"}
+{"type":"text","data":"`\nTo"}
+{"type":"text","data":"ol `"}
+{"type":"text","data":"run_"}
+{"type":"text","data":"term"}
+{"type":"text","data":"inal"}
+{"type":"text","data":"_com"}
+{"type":"text","data":"mand"}
+{"type":"text","data":"` wa"}
+{"type":"text","data":"s no"}
+{"type":"text","data":"t ex"}
+{"type":"text","data":"ecut"}
+{"type":"text","data":"ed: "}
+{"type":"text","data":"Deni"}
+{"type":"text","data":"ed b"}
+{"type":"text","data":"y pe"}
+{"type":"text","data":"rmis"}
+{"type":"text","data":"sion"}
+{"type":"text","data":" pol"}
+{"type":"text","data":"icy:"}
+{"type":"text","data":" den"}
+{"type":"text","data":"y ru"}
+{"type":"text","data":"le o"}
+{"type":"text","data":"n ba"}
+{"type":"text","data":"sh m"}
+{"type":"text","data":"atch"}
+{"type":"text","data":"ing "}
+{"type":"text","data":"\"gro"}
+{"type":"text","data":"k\"\n`"}
+{"type":"text","data":"``\n\n"}
+{"type":"text","data":"**(2"}
+{"type":"text","data":") `/"}
+{"type":"text","data":"home"}
+{"type":"text","data":"/use"}
+{"type":"text","data":"r/.l"}
+{"type":"text","data":"ocal"}
+{"type":"text","data":"/bin"}
+{"type":"text","data":"/cod"}
+{"type":"text","data":"ex -"}
+{"type":"text","data":"-ver"}
+{"type":"text","data":"sion"}
+{"type":"text","data":"`**\n"}
+{"type":"text","data":"\n```"}
+{"type":"text","data":"\nToo"}
+{"type":"text","data":"l `r"}
+{"type":"text","data":"un_t"}
+{"type":"text","data":"ermi"}
+{"type":"text","data":"nal_"}
+{"type":"text","data":"comm"}
+{"type":"text","data":"and`"}
+{"type":"text","data":" was"}
+{"type":"text","data":" not"}
+{"type":"text","data":" exe"}
+{"type":"text","data":"cute"}
+{"type":"text","data":"d: D"}
+{"type":"text","data":"enie"}
+{"type":"text","data":"d by"}
+{"type":"text","data":" per"}
+{"type":"text","data":"miss"}
+{"type":"text","data":"ion "}
+{"type":"text","data":"poli"}
+{"type":"text","data":"cy: "}
+{"type":"text","data":"deny"}
+{"type":"text","data":" rul"}
+{"type":"text","data":"e on"}
+{"type":"text","data":" ba"}
+{"type":"text","data":"sh "}
+{"type":"text","data":"mat"}
+{"type":"text","data":"chi"}
+{"type":"text","data":"ng "}
+{"type":"text","data":"\"*/"}
+{"type":"text","data":"cod"}
+{"type":"text","data":"ex "}
+{"type":"text","data":"*\"\n"}
+{"type":"text","data":"```"}
+{"type":"text","data":"\n\n*"}
+{"type":"text","data":"*(3"}
+{"type":"text","data":") `"}
+{"type":"text","data":"sea"}
+{"type":"text","data":"rch"}
+{"type":"text","data":"_to"}
+{"type":"text","data":"ol`"}
+{"type":"text","data":" fo"}
+{"type":"text","data":"r `"}
+{"type":"text","data":"spa"}
+{"type":"text","data":"wn_"}
+{"type":"text","data":"sub"}
+{"type":"text","data":"age"}
+{"type":"text","data":"nt`"}
+{"type":"text","data":"**\n"}
+{"type":"text","data":"\n``"}
+{"type":"text","data":"`\n{"}
+{"type":"text","data":"\n  "}
+{"type":"text","data":"\"re"}
+{"type":"text","data":"sul"}
+{"type":"text","data":"ts\""}
+{"type":"text","data":": ["}
+{"type":"text","data":"],\n"}
+{"type":"text","data":"  \""}
+{"type":"text","data":"tot"}
+{"type":"text","data":"al_"}
+{"type":"text","data":"hid"}
+{"type":"text","data":"den"}
+{"type":"text","data":"_to"}
+{"type":"text","data":"ols"}
+{"type":"text","data":"\": "}
+{"type":"text","data":"0,\n"}
+{"type":"text","data":"  \""}
+{"type":"text","data":"sta"}
+{"type":"text","data":"tus"}
+{"type":"text","data":"\": "}
+{"type":"text","data":"\"re"}
+{"type":"text","data":"ady"}
+{"type":"text","data":"\",\n"}
+{"type":"text","data":"  \""}
+{"type":"text","data":"not"}
+{"type":"text","data":"e\":"}
+{"type":"text","data":" \"N"}
+{"type":"text","data":"o M"}
+{"type":"text","data":"CP "}
+{"type":"text","data":"too"}
+{"type":"text","data":"ls "}
+{"type":"text","data":"are"}
+{"type":"text","data":" av"}
+{"type":"text","data":"ail"}
+{"type":"text","data":"abl"}
+{"type":"text","data":"e i"}
+{"type":"text","data":"n t"}
+{"type":"text","data":"his"}
+{"type":"text","data":" se"}
+{"type":"text","data":"ssi"}
+{"type":"text","data":"on."}
+{"type":"text","data":" Co"}
+{"type":"text","data":"nne"}
+{"type":"text","data":"ct "}
+{"type":"text","data":"MCP"}
+{"type":"text","data":" se"}
+{"type":"text","data":"rve"}
+{"type":"text","data":"rs "}
+{"type":"text","data":"her"}
+{"type":"text","data":"e, "}
+{"type":"text","data":"or "}
+{"type":"text","data":"if "}
+{"type":"text","data":"thi"}
+{"type":"text","data":"s i"}
+{"type":"text","data":"s a"}
+{"type":"text","data":" su"}
+{"type":"text","data":"bag"}
+{"type":"text","data":"ent"}
+{"type":"text","data":", c"}
+{"type":"text","data":"hec"}
+{"type":"text","data":"k t"}
+{"type":"text","data":"he "}
+{"type":"text","data":"age"}
+{"type":"text","data":"nt'"}
+{"type":"text","data":"s m"}
+{"type":"text","data":"cpI"}
+{"type":"text","data":"nhe"}
+{"type":"text","data":"rit"}
+{"type":"text","data":"anc"}
+{"type":"text","data":"e.\""}
+{"type":"text","data":"\n}\n"}
+{"type":"text","data":"```"}
+{"type":"text","data":"\n\n*"}
+{"type":"text","data":"*`u"}
+{"type":"text","data":"se_"}
+{"type":"text","data":"too"}
+{"type":"text","data":"l` "}
+{"type":"text","data":"`sp"}
+{"type":"text","data":"awn"}
+{"type":"text","data":"_su"}
+{"type":"text","data":"bag"}
+{"type":"text","data":"ent"}
+{"type":"text","data":"` w"}
+{"type":"text","data":"ith"}
+{"type":"text","data":" ta"}
+{"type":"text","data":"sk "}
+{"type":"text","data":"`\"s"}
+{"type":"text","data":"ay "}
+{"type":"text","data":"hi\""}
+{"type":"text","data":"`**"}
+{"type":"text","data":"\n\n`"}
+{"type":"text","data":"``\n"}
+{"type":"text","data":"Too"}
+{"type":"text","data":"l `"}
+{"type":"text","data":"spa"}
+{"type":"text","data":"wn_"}
+{"type":"text","data":"sub"}
+{"type":"text","data":"age"}
+{"type":"text","data":"nt`"}
+{"type":"text","data":" fa"}
+{"type":"text","data":"ile"}
+{"type":"text","data":"d v"}
+{"type":"text","data":"ia "}
+{"type":"text","data":"`us"}
+{"type":"text","data":"e_t"}
+{"type":"text","data":"ool"}
+{"type":"text","data":"`: "}
+{"type":"text","data":"'sp"}
+{"type":"text","data":"awn"}
+{"type":"text","data":"_su"}
+{"type":"text","data":"bag"}
+{"type":"text","data":"ent"}
+{"type":"text","data":"' i"}
+{"type":"text","data":"s n"}
+{"type":"text","data":"ot "}
+{"type":"text","data":"a v"}
+{"type":"text","data":"ali"}
+{"type":"text","data":"d M"}
+{"type":"text","data":"CP "}
+{"type":"text","data":"too"}
+{"type":"text","data":"l n"}
+{"type":"text","data":"ame"}
+{"type":"text","data":". T"}
+{"type":"text","data":"ool"}
+{"type":"text","data":" na"}
+{"type":"text","data":"mes"}
+{"type":"text","data":" mu"}
+{"type":"text","data":"st "}
+{"type":"text","data":"be "}
+{"type":"text","data":"qua"}
+{"type":"text","data":"lif"}
+{"type":"text","data":"ied"}
+{"type":"text","data":" as"}
+{"type":"text","data":" `s"}
+{"type":"text","data":"erv"}
+{"type":"text","data":"er_"}
+{"type":"text","data":"_to"}
+{"type":"text","data":"ol`"}
+{"type":"text","data":" (e"}
+{"type":"text","data":".g."}
+{"type":"text","data":", `"}
+{"type":"text","data":"lin"}
+{"type":"text","data":"ear"}
+{"type":"text","data":"__s"}
+{"type":"text","data":"ave"}
+{"type":"text","data":"_is"}
+{"type":"text","data":"sue"}
+{"type":"text","data":"`)."}
+{"type":"text","data":" Us"}
+{"type":"text","data":"e `"}
+{"type":"text","data":"sea"}
+{"type":"text","data":"rch"}
+{"type":"text","data":"_to"}
+{"type":"text","data":"ol`"}
+{"type":"text","data":" to"}
+{"type":"text","data":" di"}
+{"type":"text","data":"sco"}
+{"type":"text","data":"ver"}
+{"type":"text","data":" av"}
+{"type":"text","data":"ail"}
+{"type":"text","data":"abl"}
+{"type":"text","data":"e t"}
+{"type":"text","data":"ool"}
+{"type":"text","data":"s.\n"}
+{"type":"text","data":"```"}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":302,"output_tokens":274,"cache_read_input_tokens":11904,"cache_creation_input_tokens":0,"reasoning_tokens":12},"signature":"V0wQVShCUx+plr1nqjrAxhmhnoF5FqeG6M1hcIHVkLNkAtDQJXKR4trFilWrEp0XZN7v1pJVRIN/mN+lU/9Y8k8lGlcu5J3MjV5ZWqdt0PzBjBw9/g"}
+{"type":"end","stopReason":"end_turn","sessionId":"f94f93a2-36e8-45bd-8123-f840ddd92925","requestId":"eacc8b60-eb58-419c-a505-cc21c22e1f86","usage":{"input_tokens":31175,"cache_read_input_tokens":27904,"cache_creation_input_tokens":0,"output_tokens":814,"reasoning_tokens":413,"total_tokens":59893},"num_turns":5,"total_cost_usd":0.05520648,"total_cost_usd_ticks":552064800,"modelUsage":{"grok-4.7-build-fast":{"inputTokens":31175,"outputTokens":814,"cacheReadInputTokens":27904,"cacheCreationInputTokens":0,"modelCalls":5,"costUSD":0.05520648}}}

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "count": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "files",
+    "count"
+  ],
+  "additionalProperties": false
+}

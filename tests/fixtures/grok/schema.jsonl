@@ -1,0 +1,54 @@
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"thought","data":"The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" wants"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" respond"}
+{"type":"thought","data":" with"}
+{"type":"thought","data":" JSON"}
+{"type":"thought","data":" that"}
+{"type":"thought","data":" matches"}
+{"type":"thought","data":" a"}
+{"type":"thought","data":" specific"}
+{"type":"thought","data":" schema"}
+{"type":"thought","data":":"}
+{"type":"thought","data":" {\""}
+{"type":"thought","data":"type"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"\""}
+{"type":"thought","data":"object"}
+{"type":"thought","data":"\",\""}
+{"type":"thought","data":"properties"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"{\""}
+{"type":"thought","data":"word"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"{\""}
+{"type":"thought","data":"type"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"\""}
+{"type":"thought","data":"string"}
+{"type":"thought","data":"\"}},"}
+{"type":"thought","data":"\""}
+{"type":"thought","data":"required"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"[\""}
+{"type":"thought","data":"word"}
+{"type":"thought","data":"\"],"}
+{"type":"thought","data":"\""}
+{"type":"thought","data":"additional"}
+{"type":"thought","data":"Properties"}
+{"type":"thought","data":"\":"}
+{"type":"thought","data":"false"}
+{"type":"thought","data":"}\n"}
+{"type":"text","data":"{\""}
+{"type":"text","data":"word"}
+{"type":"text","data":"\":"}
+{"type":"text","data":"\""}
+{"type":"text","data":"pong"}
+{"type":"text","data":"\"}"}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","enter_plan_mode","exit_plan_mode","send_feedback","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":17097,"output_tokens":87,"cache_read_input_tokens":1536,"cache_creation_input_tokens":0,"reasoning_tokens":81},"signature":"k+YOZPFreyoRnh6rhupPO9aaSxqofQP0OGz94+9dJeu9rfEtQmUypH9/TuBl4vKsQHojWSVbQ6y5j4fQyT6zAeUy89bFDF5fgny03s1gTJfh6HNvy3F2YIi3Sh3Ul11YoEpfqd6NkaZg3t/eh7/NNzyyCCvS3E1CdYzbWCifBFCJS0PYzJf1k+q3yoAcTM9lXlyRRku4DvpQ9AQsnKTxgUoSrJ1HSiANyZ3rtDRmL11eAqH+VHPBhz/rTBOyaC4uFwegkHtI5eXK2813qYPE6I4zF0qtlEOjH67NCtqEoSAyDLwIapPZ2UvGIPx6MJ0zBIoYr8DUJ9sG9b8BUajXdjqLMjtdBpW0yL/u1LW2RObjsC/VWRF0O7TmdJocSb07zQqL05/KpAh/ppaZ8s5sFrm9XEwieUolO9jSbS0u/vSzWCRtkmxSlaHBNPHtSjrDte95k5o+mlpFMnKNxqZ+e+3W8TmQkZn6qRJ9a6Ss6MnLfmss0bDs"}
+{"type":"end","stopReason":"end_turn","sessionId":"01a0ea6a-7a25-7a01-8821-551b2cf28948","requestId":"bdaa0a20-b3df-4cc4-a78f-e553814d8675","usage":{"input_tokens":17097,"cache_read_input_tokens":1536,"cache_creation_input_tokens":0,"output_tokens":87,"reasoning_tokens":81,"total_tokens":18720},"num_turns":1,"total_cost_usd":0.02412912,"total_cost_usd_ticks":241291200,"modelUsage":{"grok-4.7-build-fast":{"inputTokens":17097,"outputTokens":87,"cacheReadInputTokens":1536,"cacheCreationInputTokens":0,"modelCalls":1,"costUSD":0.02412912}},"structuredOutput":{"word":"pong"}}

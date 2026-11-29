@@ -1,0 +1,19 @@
+{
+  "runs_dir": "~/.local/state/agentctl/runs",
+  "tmux_session": "agents",
+  "claude_hooks": {
+    "source": "~/.claude/settings.json",
+    "required": {
+      "PreToolUse": ["pre_tool_use.py"],
+      "UserPromptSubmit": ["user_prompt_submit.py"]
+    },
+    "optional": {
+      "PreToolUse": ["guard_global_rules.py"]
+    }
+  },
+  "agy_hooks": {
+    "source": "~/.gemini/config/hooks.json",
+    "required": ["command-guard"],
+    "optional": ["global-rules-guard"]
+  }
+}

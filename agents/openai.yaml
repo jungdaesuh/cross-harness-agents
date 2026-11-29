@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Harness Agents"
+  short_description: "Run a worker on another coding harness and verify its result"
+  default_prompt: "Use $cross-harness-agents to run this unit on an allowed cross-harness lane as a read-only leaf worker, reuse or resume relevant existing context, then report its result, state and tokens after closing task-owned agents and tmux windows while preserving saved sessions."

@@ -1,0 +1,37 @@
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","update_goal","enter_plan_mode","exit_plan_mode","send_feedback","web_search","web_fetch","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","update_goal","enter_plan_mode","exit_plan_mode","send_feedback","web_search","web_fetch","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"thought","data":"The"}
+{"type":"thought","data":" user"}
+{"type":"thought","data":" wants"}
+{"type":"thought","data":" me"}
+{"type":"thought","data":" to"}
+{"type":"thought","data":" reply"}
+{"type":"thought","data":" with"}
+{"type":"thought","data":" exactly"}
+{"type":"thought","data":" one"}
+{"type":"thought","data":" word"}
+{"type":"thought","data":":"}
+{"type":"thought","data":" p"}
+{"type":"thought","data":"ong"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" This"}
+{"type":"thought","data":" is"}
+{"type":"thought","data":" a"}
+{"type":"thought","data":" simple"}
+{"type":"thought","data":" request"}
+{"type":"thought","data":"."}
+{"type":"thought","data":" I"}
+{"type":"thought","data":" should"}
+{"type":"thought","data":" just"}
+{"type":"thought","data":" say"}
+{"type":"thought","data":" \""}
+{"type":"thought","data":"pong"}
+{"type":"thought","data":"\""}
+{"type":"thought","data":" and"}
+{"type":"thought","data":" nothing"}
+{"type":"thought","data":" else"}
+{"type":"thought","data":"."}
+{"type":"text","data":"pong"}
+{"type":"available_commands","tools":["run_terminal_command","read_file","search_replace","list_dir","grep","todo_write","monitor","search_tool","use_tool","update_goal","enter_plan_mode","exit_plan_mode","send_feedback","web_search","web_fetch","write"],"commands":["compact","context","code-review","implement"]}
+{"type":"usage","usage":{"input_tokens":18298,"output_tokens":32,"cache_read_input_tokens":1152,"cache_creation_input_tokens":0,"reasoning_tokens":31},"signature":"6kGxpC3aEniaGbhiM0ONQW5MUphPsyKQdUD2Z7f/ISIdcxB79C74NPPj3aQkC/stDvJ7xBWBTUStbAifAcNuMRjLOG5LTD6Sl0/AUMLgkCLfjbR0dC0XDYLkj6JoxQ0bN4pY8cc4B7NR3C78gg1OV7qLZQFYeR1bjpXyxEp/93Z1SOq5o/gjJ5oztIOrvsaZVb4QTAtdcUY"}
+{"type":"end","stopReason":"end_turn","sessionId":"effc6a8f-2893-4613-aad9-47be2e97f103","requestId":"c79dd5c5-a61f-4b26-8e7e-8cf28d3b5fcb","usage":{"input_tokens":18298,"cache_read_input_tokens":1152,"cache_creation_input_tokens":0,"output_tokens":32,"reasoning_tokens":31,"total_tokens":19482},"num_turns":1,"total_cost_usd":0.02540752,"total_cost_usd_ticks":254075200,"modelUsage":{"grok-4.7-build-fast":{"inputTokens":18298,"outputTokens":32,"cacheReadInputTokens":1152,"cacheCreationInputTokens":0,"modelCalls":1,"costUSD":0.02540752}}}

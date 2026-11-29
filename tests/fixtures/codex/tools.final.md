@@ -1,0 +1,1 @@
+`src/ops.py` defines `mul(a, b)` to return the product of its arguments and `div(a, b)` to return their quotient.

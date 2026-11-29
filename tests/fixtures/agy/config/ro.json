@@ -1,0 +1,26 @@
+{
+  "agentMode": "",
+  "toolPermission": "proceed-in-sandbox",
+  "allowNonWorkspaceAccess": false,
+  "disableSlashCommands": true,
+  "enableTerminalSandbox": true,
+  "permissions": {
+    "allow": [],
+    "deny": [
+      "write_file(*)",
+      "mcp(*)",
+      "read_url(*)",
+      "execute_url(*)",
+      "command(claude)",
+      "command(codex)",
+      "command(grok)",
+      "command(agy)",
+      "command(opencode)",
+      "command(oracle)",
+      "command(agentctl)",
+      "command(agentctl.py)",
+      "command(regex:\\S*/(claude|codex|grok|agy|opencode|oracle|agentctl|agentctl\\.py))",
+      "command(regex:python3?(\\.[0-9]+)? \\S*agentctl(\\.py)?)"
+    ]
+  }
+}

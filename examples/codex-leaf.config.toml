@@ -1,0 +1,39 @@
+# Leaf-worker overlay for agentctl: `codex exec -p leaf ...`
+# Layered by Codex on top of ~/.codex/config.toml (auth, model provider and
+# execpolicy rules stay unchanged). Disables delegation, memory, plugins,
+# apps, goals, skill instructions, live web search, MCP servers and non-safety hooks.
+
+developer_instructions = """
+You are a leaf worker launched by an orchestrator. Use your shell tool normally to read files
+and run commands for the task in the user message. Do not look up external memory stores or
+skill files unless instructed, and do the task yourself without delegating to subagents or
+other agent CLIs.
+"""
+
+notify = []
+web_search = "disabled"
+
+[agents]
+enabled = false
+
+[features]
+memories = false
+plugins = false
+apps = false
+goals = false
+
+[features.multi_agent_v2]
+enabled = false
+
+[skills]
+include_instructions = false
+
+# Example: disable every MCP server declared in ~/.codex/config.toml (generate
+# automatically for your machine with `agentctl init --codex-profile`).
+# [mcp_servers.example]
+# enabled = false
+
+# Example: disable non-safety hooks in ~/.codex/hooks.json while keeping
+# pre_tool_use and user_prompt_submit active.
+# [hooks.state."/home/user/.codex/hooks.json:session_start:0:0"]
+# enabled = false

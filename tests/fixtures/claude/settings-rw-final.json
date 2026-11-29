@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(claude)",
+      "Bash(claude *)",
+      "Bash(*/claude)",
+      "Bash(*/claude *)",
+      "Bash(codex)",
+      "Bash(codex *)",
+      "Bash(*/codex)",
+      "Bash(*/codex *)",
+      "Bash(grok)",
+      "Bash(grok *)",
+      "Bash(*/grok)",
+      "Bash(*/grok *)",
+      "Bash(agy)",
+      "Bash(agy *)",
+      "Bash(*/agy)",
+      "Bash(*/agy *)",
+      "Bash(opencode)",
+      "Bash(opencode *)",
+      "Bash(*/opencode)",
+      "Bash(*/opencode *)",
+      "Bash(oracle)",
+      "Bash(oracle *)",
+      "Bash(*/oracle)",
+      "Bash(*/oracle *)",
+      "Bash(*agentctl*)",
+      "WebFetch",
+      "WebSearch"
+    ],
+    "disableBypassPermissionsMode": "disable",
+    "blockWritesOutsideWorkingDirectories": true,
+    "defaultMode": "dontAsk"
+  },
+  "sandbox": {
+    "enabled": false
+  },
+  "disableAllHooks": true,
+  "disableWorkflows": true,
+  "autoMemoryEnabled": false,
+  "disableAgentView": true,
+  "crossSessionInbound": "refuse"
+}

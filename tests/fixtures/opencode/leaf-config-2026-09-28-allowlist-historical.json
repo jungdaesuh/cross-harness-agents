@@ -1,0 +1,68 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "autoupdate": false,
+  "snapshot": false,
+  "lsp": false,
+  "formatter": false,
+  "agent": {
+    "leaf-ro": {
+      "mode": "primary",
+      "description": "Leaf worker, read-only: no delegation, no skills, no edits, shell limited to read-only commands.",
+      "permission": {
+        "*": "deny",
+        "read": {
+          "*": "allow",
+          "*.env": "deny",
+          "*.env.*": "deny",
+          "*.env.example": "allow"
+        },
+        "glob": "allow",
+        "grep": "allow",
+        "list": "allow",
+        "todowrite": "allow",
+        "bash": {
+          "*": "deny",
+          "ls": "allow",
+          "ls *": "allow",
+          "cat *": "allow",
+          "head *": "allow",
+          "tail *": "allow",
+          "wc *": "allow",
+          "pwd": "allow",
+          "grep *": "allow",
+          "rg *": "allow",
+          "git status*": "allow",
+          "git log*": "allow",
+          "git diff*": "allow",
+          "git show*": "allow",
+          "*>*": "deny",
+          "*--output*": "deny",
+          "*--pre*": "deny"
+        },
+        "external_directory": "deny",
+        "doom_loop": "deny"
+      }
+    },
+    "leaf-rw": {
+      "mode": "primary",
+      "description": "Leaf worker, workspace write: no delegation, no skills, edit/write tools confined to the working directory; bash is NOT path-confined.",
+      "permission": {
+        "*": "allow",
+        "task": "deny",
+        "skill": "deny",
+        "question": "deny",
+        "webfetch": "deny",
+        "websearch": "deny",
+        "external_directory": "deny",
+        "doom_loop": "deny",
+        "read": {
+          "*": "allow",
+          "*.env": "deny",
+          "*.env.*": "deny",
+          "*.env.example": "allow"
+        }
+      }
+    }
+  }
+}
